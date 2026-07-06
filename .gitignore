@@ -1,0 +1,25 @@
+# Ignorar tudo por padrão
+*
+
+# Desfazer o ignorar em diretórios para que o Git possa entrar neles
+!*/
+
+# Permitir apenas os arquivos do nosso projeto SecSpec
+!.gitignore
+!README.md
+!secspec-cli.js
+!secspec.md
+
+# Ocultar todos os arquivos soltos na raiz (como security.md, resultado.md, etc.)
+# Mas como já fizemos "*" no início e permitimos apenas alguns arquivos acima, o resto está oculto.
+
+# Configurações do Agente - Ocultar todas as skills e workflows do openspec
+.agent/skills/*
+!.agent/skills/secspec-verify/
+!.agent/skills/secspec-verify/*
+
+.agent/workflows/*
+!.agent/workflows/opsx-verify-security.md
+
+# Ignorar a pasta de planejamento do openspec que você estava usando
+/openspec/
