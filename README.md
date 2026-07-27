@@ -20,6 +20,16 @@ node secspec-cli.js
 
 Isso fará com que o template padrão de segurança (`secspec.md`) e a lógica do agente sejam instalados na pasta do seu projeto.
 
+## Atualizando
+
+Quando a skill (`SKILL.md`) receber melhorias nesta fonte, atualize projetos já inicializados sem perder sua política customizada:
+
+```bash
+node secspec-cli.js update
+```
+
+Esse comando sobrescreve apenas a skill e o workflow (`.agent/skills/secspec-verify`, `.agent/workflows/opsx-verify-security.md`) — o seu `secspec.md` **nunca** é sobrescrito automaticamente.
+
 ## Utilização
 
 No chat com a Inteligência Artificial, digite o seguinte comando:
@@ -35,3 +45,7 @@ Para auditar um alvo específico (como o módulo de login ou banco de dados), pa
 ```
 
 O Agente fará uma **Análise Estática** do seu código-fonte e, após relatar vulnerabilidades arquiteturais, perguntará se você deseja prosseguir para uma **Análise Dinâmica** (testes diretos).
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais detalhes.

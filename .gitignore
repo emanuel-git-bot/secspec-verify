@@ -9,6 +9,10 @@
 !README.md
 !secspec-cli.js
 !secspec.md
+!package.json
+!LICENSE
+!test/**
+!.github/**
 
 # Ocultar todos os arquivos soltos na raiz (como security.md, resultado.md, etc.)
 # Mas como já fizemos "*" no início e permitimos apenas alguns arquivos acima, o resto está oculto.
